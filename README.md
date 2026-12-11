@@ -55,6 +55,8 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 
 No Doom game data is included. GameNexumVita is a fan project and not affiliated with Sony Interactive Entertainment, Google/YouTube or id Software.
 
+If you want to track progress more closely, give feedback, or join the discussion: 🔗 Discord Community:https://discord.com/invite/xkSFYMCgHH
+
 ## Links
 - Discord: https://discord.com/invite/xkSFYMCgHH
 - GameNexum: https://github.com/Paxrisen/GameNexum
