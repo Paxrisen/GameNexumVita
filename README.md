@@ -1,10 +1,10 @@
-# GameNexumVita v1.1
+# GameNexumVita v1.2
 
 An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.1.vpk`
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.2.vpk`
 From v1.1 on the app updates itself: it checks this page at start-up (**Info → Settings → App update**).
 
 ## Features
@@ -15,10 +15,12 @@ From v1.1 on the app updates itself: it checks this page at start-up (**Info →
 - **Medals:** for Raptor Vita Port, C2-Vita and OpenRCT2Vita
 - **Social Hub (experimental):** activity feed, friends and messages read from the data stored on your Vita
 - **Media:** photo gallery (albums, slideshow, zoom), music player (MP3, OGG, FLAC, WAV, MIDI), video player (MP4 H.264, up to 1920×1088)
-- **YouTube inside the app:** home feed, search with channels, channel pages, subscribe, subscriptions, history, Google login, 720p, comments (experimental), no ads
+- **YouTube inside the app:** endless home feed, **Shorts** (portrait mode) and a **Live** section matched to your interests, search with channels, channel pages, subscriptions, history, Google login, 720p, **like & subscribe** in the player, **read and write comments**, read the live chat, no ads
 - **Notes**, **calendar** with public holidays for 10 countries, **weather** (Open-Meteo)
 - **Files:** all partitions, multi-select, copy / move / delete, VPK install, USB mode, FTP server
-- **PS button:** opens a controls window with Sleep / Restart / Power off (replaces the quick menu while the app runs)
+- **Tools:** download and install VPKs straight from **GitHub releases** (shows which version you have installed) and a **calculator**
+- **PS button:** opens a controls window with LiveArea / Sleep / Restart / Power off (replaces the quick menu while the app runs)
+- **Info:** links with QR codes, full update history
 - **Settings:** dark / light theme, seasonal designs, sidebar or top bar, German / English, startup sound, app update
 - **Optional LiveArea replacement (GNXV Helper plugin + kernel module):**
   - boots straight into GameNexumVita, without LiveArea sounds, with the app picture and a loading bar
@@ -26,14 +28,22 @@ From v1.1 on the app updates itself: it checks this page at start-up (**Info →
   - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back
   - hold **L** while the Vita boots to skip the helper
 
-## What's new in v1.1
+## What's new in v1.2
+- **YouTube:** lists load endlessly and faster (cache) · new **Shorts** tab (opens in portrait, swipe for the next one) · new **Live** tab · Shorts and Live are picked from your searches and the channels you watch · **like** and **subscribe** buttons in the player · **write comments** · live chat (reading) · smoother video start · video memory is cleaned up automatically, so videos keep starting after long sessions
+- **New Tools section:** GitHub downloader (enter a repository or link, pick a release, install – your installed version is marked) and a calculator
+- **PS window:** new LiveArea button
+- **Info:** update history for every version, GameNexumVita link with QR code
+
+<details><summary>v1.1</summary>
+
 PS button controls window with power options · Pong and FreeCell · trophies sortable · L/R switches categories straight from the menu · hint bar removed for more space · LiveArea replacement without sounds, boot picture, pause menu to close games · new YouTube section (channels, channel search, subscribe, comments) · built-in auto updater · faster start-up · all Vita game icons load · fixes (VPK install dialog, Pong).
+</details>
 
 ## Requirements
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.1.vpk` to your Vita and install it with VitaShell (or update from inside v1.0 via the file manager).
+1. Copy `GameNexumVita_v1.2.vpk` to your Vita and install it with VitaShell. Already on v1.1? The app offers the update itself (**Info → Settings → App update**).
 2. Optional LiveArea replacement: in the app go to **Info → Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
 3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
@@ -65,6 +75,7 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | Ideas for hiding the LiveArea: Vita Return to Launcher by jimbob4000 | MIT |
 | taiHEN stubs (yifanlu) | MIT |
 | stb_image (Sean Barrett) | public domain / MIT |
+| QR codes generated with python-qrcode | BSD |
 | Weather data: Open-Meteo | CC BY 4.0 |
 
 No Doom game data is included. GameNexumVita is a fan project and not affiliated with Sony Interactive Entertainment, Google/YouTube or id Software.
@@ -73,4 +84,5 @@ If you want to track progress more closely, give feedback, or join the discussio
 
 ## Links
 - Discord: https://discord.com/invite/xkSFYMCgHH
+- My other Vita projects: https://github.com/Paxrisen
 - GameNexum: https://github.com/Paxrisen/GameNexum
