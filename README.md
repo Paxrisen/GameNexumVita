@@ -75,7 +75,6 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | Ideas for hiding the LiveArea: Vita Return to Launcher by jimbob4000 | MIT |
 | taiHEN stubs (yifanlu) | MIT |
 | stb_image (Sean Barrett) | public domain / MIT |
-| QR codes generated with python-qrcode | BSD |
 | Weather data: Open-Meteo | CC BY 4.0 |
 
 No Doom game data is included. GameNexumVita is a fan project and not affiliated with Sony Interactive Entertainment, Google/YouTube or id Software.
