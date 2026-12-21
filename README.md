@@ -1,17 +1,17 @@
-# GameNexumVita v1.3
+# GameNexumVita v1.3.1
 
 An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.3.vpk`
-From v1.1 on the app updates itself: it checks this page at start-up (**Info → Settings → App update**).
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.3.1.vpk`
+The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.3.1 once by hand – the updater of those versions could not download big releases.
 
 ## Features
-- **Home dashboard:** last played game, recently played, quick start
-- **Games:** all installed games and apps in 13 categories, launched directly (grid or list)
+- **Home dashboard:** last played game with play time, recently played, quick start, weather / medals / events / info cards
+- **Games:** all installed games and apps in 13 categories (your own order), launched directly (grid or list), **play time** for every game started from the app
 - **Arcade:** Doom running inside the app (**Freedoom 1 & 2 included**, or your own doom.wad / doom2.wad / plutonia.wad / tnt.wad in `ux0:data/GameNexumVita/doom/`), **OpenTyrian** (freeware Tyrian 2.1 included), Snake, Pong against the Vita, FreeCell, Solitaire, Minesweeper, chess against the Vita and Sudoku
-- **Trophies:** all trophies stored on your Vita, with grades, icons and descriptions, sortable by name or date
+- **Trophies:** all trophies stored on your Vita, with grades, icons, descriptions, **earned status and progress**, sortable by name or date
 - **Medals:** for Raptor Vita Port, C2-Vita and OpenRCT2Vita
 - **Social Hub (experimental):** activity feed, friends and messages read from the data stored on your Vita
 - **Media:** photo gallery (albums, slideshow, zoom), music player (MP3, OGG, FLAC, WAV, MIDI), video player (MP4 H.264, up to 1920×1088)
@@ -21,7 +21,8 @@ From v1.1 on the app updates itself: it checks this page at start-up (**Info →
 - **GitHub:** download and install VPKs straight from **GitHub releases** (shows which version you have installed)
 - **Calculator**
 - **PS button:** opens a controls window with LiveArea / Sleep / Restart / Power off (replaces the quick menu while the app runs)
-- **Info:** links with QR codes, full update history
+- **Profile:** souls level from medals **and trophies**, games completed to 100%, statistics
+- **Info:** links with QR codes, full update history, list of all projects used
 - **Status bar:** battery with percent, Wi-Fi symbol with signal strength
 - **Settings:** dark / light theme, seasonal designs, sidebar or top bar, German / English, startup sound, app update
 - **Optional LiveArea replacement (GNXV Helper plugin + kernel module):**
@@ -30,13 +31,27 @@ From v1.1 on the app updates itself: it checks this page at start-up (**Info →
   - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back
   - hold **L** while the Vita boots to skip the helper
 
-## What's new in v1.3
+## What's new in v1.3.1
+- **Trophies:** earned trophies are now shown (progress in % per game, locked trophies dimmed) · games with all trophies appear under **100% completed** on the profile · trophies count towards the **souls level**
+- **Souls:** resetting a medal game to 0% keeps the souls you earned
+- **Play time** for every game, homebrew and port started from the app – shown in the game list and on the start page
+- **Game categories:** sort them yourself (SELECT, then L/R) · smaller text so names and counts fit
+- **New icons everywhere** – also for all buttons (✕ ○ △ □, L/R, START, SELECT), weather, calendar, holidays and game categories · AI head with animated eyes
+- **Settings** moved into the side menu · **Info** is a card on the start page, with a new list of all projects used
+- **Start page:** SELECT = new AI tip, tap weather / medals / events to open them, more recently played games
+- Clearer weather, Doom and Arcade screens · new **pause picture** · new **USB window**
+- **Faster autoboot** (about 6 s instead of 10–11 s) · YouTube more stable (crash fixed) and with fewer requests · the **app updater** now handles big releases
+- Language switch with START in the side menu · PlayStation Mobile runtime hidden from the game list
+
+<details><summary>v1.3</summary>
+
 - **Arcade:** OpenTyrian (freeware Tyrian 2.1 included, own pause menu) · new games: **Solitaire**, **Minesweeper**, **chess** against the Vita (3 strengths) and **Sudoku** (3 difficulties) · Doom and Tyrian come first
 - **Doom:** Freedoom Phase 1 & 2 are now included – Doom works out of the box
 - **New icon set** across the whole app · battery shows its percentage · Wi-Fi symbol greys out with weak signal
 - **GitHub** and **Calculator** are now their own sidebar entries · GitHub list has no limit any more and no duplicate entries
 - **YouTube:** new **Watch later** tab – press □ on any video, synced with your YouTube account, loads endlessly · fewer requests to YouTube, automatic retry when YouTube's bot check blocks · closes a game suspended in the background when video memory runs out
 - Startup sound off by default (put your own `startup.wav` into `ux0:data/GameNexumVita/` to use one)
+</details>
 
 <details><summary>v1.2</summary>
 
@@ -55,8 +70,8 @@ PS button controls window with power options · Pong and FreeCell · trophies so
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.3.vpk` to your Vita and install it with VitaShell. Already on v1.1? The app offers the update itself (**Info → Settings → App update**).
-2. Optional LiveArea replacement: in the app go to **Info → Settings** → enable **Autoboot**, then reboot.
+1. Copy `GameNexumVita_v1.3.1.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
+2. Optional LiveArea replacement: in the app go to **Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
 3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
 
