@@ -32,6 +32,7 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
   - hold **L** while the Vita boots to skip the helper
 
 ## What's new in v1.3.2
+- **Fixed:** Vita games crashed at start even with **Loading picture + pause menu** switched off – the video memory is now only reserved while the setting is on (takes effect after a reboot)
 - **Files:** in the □ menu only the USB entries keep an icon – cleaner list
 - **Loading picture + pause menu:** the setting now warns that some Vita games may crash at start while it is on (it reserves video memory) – switch it off for those games. A fix is being worked on.
 - The **boot picture** comes back automatically if it was switched off after a failed boot
