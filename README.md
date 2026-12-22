@@ -1,11 +1,11 @@
-# GameNexumVita v1.3.2
+# GameNexumVita v1.3.3
 
 An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.3.2.vpk`
-The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.3.2 once by hand – the updater of those versions could not download big releases.
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.3.3.vpk`
+The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.3.3 once by hand – the updater of those versions could not download big releases.
 
 ## Features
 - **Home dashboard:** last played game with play time, recently played, quick start, weather / medals / events / info cards
@@ -31,11 +31,21 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
   - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back
   - hold **L** while the Vita boots to skip the helper
 
-## What's new in v1.3.2
+## What's new in v1.3.3
+- **Loading picture + pause menu** no longer use any video memory – Vita games that crashed at start with the setting on now start normally
+- **More stable:** the background kernel module now runs only once per Vita start (before, every return to the app loaded it again)
+- **Profile:** "100% completed" shows different games every time you open it
+- **YouTube:** SELECT opens the channel of a video on the home page too · subscribing works for every video in the player
+- After updating: open the app once, then **restart the Vita** so the new module is used
+
+<details><summary>v1.3.2</summary>
+
 - **Fixed:** Vita games crashed at start even with **Loading picture + pause menu** switched off – the video memory is now only reserved while the setting is on (takes effect after a reboot)
 - **Files:** in the □ menu only the USB entries keep an icon – cleaner list
-- **Loading picture + pause menu:** the setting now warns that some Vita games may crash at start while it is on (it reserves video memory) – switch it off for those games. A fix is being worked on.
+- **Loading picture + pause menu:** the setting now warns that some Vita games may crash at start while it is on (it reserves video memory) – switch it off for those games. Fixed in v1.3.3.
 - The **boot picture** comes back automatically if it was switched off after a failed boot
+
+</details>
 
 <details><summary>v1.3.1</summary>
 
@@ -79,10 +89,10 @@ PS button controls window with power options · Pong and FreeCell · trophies so
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.3.2.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
+1. Copy `GameNexumVita_v1.3.3.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
 2. Optional LiveArea replacement: in the app go to **Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
-3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu. Note: some Vita games may crash at start while this is on.
+3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
 
 Media folders: photos `ux0:picture`, music `ux0:music`, videos `ux0:video` (or the `pictures`, `music`, `video` folders inside `ux0:data/GameNexumVita/`).
 
