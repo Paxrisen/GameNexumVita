@@ -36,6 +36,8 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **More stable:** the background kernel module now runs only once per Vita start (before, every return to the app loaded it again)
 - **Profile:** "100% completed" shows different games every time you open it
 - **YouTube:** SELECT opens the channel of a video on the home page too · subscribing works for every video in the player
+- **Profile:** "Games at 100%" now counts the games with all trophies
+- **Fixed:** the letters L and R in names (e.g. YouTube channels) and on the keyboard showed up as button icons
 - After updating: open the app once, then **restart the Vita** so the new module is used
 
 <details><summary>v1.3.2</summary>
