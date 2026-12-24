@@ -18,6 +18,10 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 |---|---|
 | ![Browser](images/browser.png) | ![Calc](images/calc.png) |
 
+| Chess | FreeCell | Mines |
+|---|---|---|
+| ![Chess](images/chess.png) | ![FreeCell](images/freecell.png) | ![Mines](images/mines.png) |
+
 *Rendered from the app itself with invented demo games.*
 
 ## Features
@@ -26,7 +30,7 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **ROMs:** pick the folders with your ROMs, choose an installed emulator per console and start them right from the launcher – with covers. Works with RetroArch, Emu4Vita++, Azahar, DSVita, NooDS, DaedalusX64, Flycast, PCSX AwO and FAKE-08 (no ROMs or emulators are included)
 - **Arcade:** Doom running inside the app (**Freedoom 1 & 2 included**, or your own doom.wad / doom2.wad / plutonia.wad / tnt.wad in `ux0:data/GameNexumVita/doom/`), **OpenTyrian** (freeware Tyrian 2.1 included), Snake, Pong against the Vita, FreeCell, Solitaire, Minesweeper, chess against the Vita and Sudoku
 - **Trophies:** all trophies stored on your Vita, with grades, icons, descriptions, **earned status and progress**, sortable by name or date
-- **Medals:** for Raptor Vita Port, C2-Vita and OpenRCT2Vita
+- **Medals:** for Raptor Vita Port, C2-Vita, OpenRCT2Vita and Z-Vita
 - **Social Hub (experimental):** friends list, activity feed and messages read from the data stored on your Vita (the app never signs in to PSN)
 - **Media:** photo gallery (albums, slideshow, zoom), music player (MP3, OGG, FLAC, WAV, MIDI), video player (MP4 H.264, up to 1920×1088)
 - **YouTube inside the app:** endless home feed, **Shorts** (portrait mode) and a **Live** section matched to your interests, search with channels, channel pages, subscriptions, history, **watch later** (synced with your account), Google login, 720p, **like & subscribe** in the player, **read and write comments**, read the live chat, no ads
@@ -56,6 +60,7 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **ROMs in the launcher:** choose your ROM folders and an installed emulator, then start games directly – with covers, play time and search. Single games or whole consoles can be hidden
 - **Game window** before the start: picture, play time, trophies or medals (can be switched off)
 - **Own game categories** with icons, optional genres, more built-in categories · pictures also show for Vita games you have never started
+- **Medals for Z-Vita**, new pictures for all ports · **Arcade:** chess, FreeCell, Solitaire and Mines redrawn with new pieces, cards and symbols
 - **Browser** with reading view · **Office** with Writer and Calc · **Backup** for saves and the launcher · **Search** across everything
 - **Always back to the launcher** after emulators and ports · **pause menu for ports** (own switch in the settings)
 - **Adjust the menu:** hide and move sections · **brightness** inside the app · analogue or digital clock on the start page
@@ -157,7 +162,7 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | libwebp, nanosvg, TLSF | BSD-3-Clause, zlib, BSD-3-Clause |
 | Knowledge about starting ROMs: Pocket Shelf by fthdgn | MIT |
 | Cover names and downloads: libretro-thumbnails | pictures belong to their owners, none are included |
-| DejaVu Sans (chess pieces, browser) | Bitstream Vera / DejaVu license |
+| DejaVu Sans (browser) | Bitstream Vera / DejaVu license |
 | Nuked OPL3 | LGPL-2.1+ |
 | Freedoom GENMIDI instrument bank | BSD-3-Clause |
 | SDL2 | zlib |
