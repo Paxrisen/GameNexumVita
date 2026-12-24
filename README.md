@@ -43,7 +43,7 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **GitHub:** download and install VPKs straight from **GitHub releases** (shows which version you have installed)
 - **Calculator**
 - **PS button:** opens a controls window with LiveArea / Sleep / Restart / Power off (replaces the quick menu while the app runs)
-- **Profile:** souls level from medals **and trophies**, games completed to 100%, statistics
+- **Profile:** souls level from medals **and trophies**, games completed to 100%, statistics, **look back at your play time** by week and year
 - **Info:** links with QR codes, full update history, list of all projects used
 - **Status bar:** battery with percent, Wi-Fi symbol with signal strength
 - **Settings:** dark / light theme, seasonal designs, brightness, hide and reorder menu entries, analogue or digital clock, sidebar or top bar, German / English, startup sound, app update
@@ -56,7 +56,8 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 
 ## What's new in v1.4.1
 - **Delete games in the launcher:** normally (game data stays, a Vita save is backed up first) or completely with saves, updates, DLC and the data folders you choose
-- **Start sound and quiet background music**, both can be switched off in the settings
+- **Look back at your play time** in the profile: most played games of the week and the year, with a chart, longest day and days in a row
+- **Start sound and quiet background music**, each with five volumes and an off switch
 - Arrows show when the list of categories or genres goes on
 
 ## What's new in v1.4
