@@ -1,21 +1,39 @@
-# GameNexumVita v1.3.3
+# GameNexumVita v1.4
+
+![GameNexumVita](images/banner.png)
 
 An all-in-one suite and optional LiveArea replacement for the PS Vita, in the design of the GameNexum app.
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.3.3.vpk`
-The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.3.3 once by hand – the updater of those versions could not download big releases.
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.4.vpk`
+The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.4 once by hand – the updater of those versions could not download big releases.
+
+## Screenshots
+| Home | Game window | ROMs |
+|---|---|---|
+| ![Home](images/home.png) | ![Game window](images/window.png) | ![ROMs](images/romlist.png) |
+
+| Browser | Calc |
+|---|---|
+| ![Browser](images/browser.png) | ![Calc](images/calc.png) |
+
+*Rendered from the app itself with invented demo games.*
 
 ## Features
 - **Home dashboard:** last played game with play time, recently played, quick start, weather / medals / events / info cards
-- **Games:** all installed games and apps in 13 categories (your own order), launched directly (grid or list), **play time** for every game started from the app
+- **Games:** all installed games and apps in categories (your own order, **own categories** with an icon, optional genres), launched directly (grid or list), **play time** for every game started from the app, a **game window** with picture, play time and trophies before the start
+- **ROMs:** pick the folders with your ROMs, choose an installed emulator per console and start them right from the launcher – with covers. Works with RetroArch, Emu4Vita++, Azahar, DSVita, NooDS, DaedalusX64, Flycast, PCSX AwO and FAKE-08 (no ROMs or emulators are included)
 - **Arcade:** Doom running inside the app (**Freedoom 1 & 2 included**, or your own doom.wad / doom2.wad / plutonia.wad / tnt.wad in `ux0:data/GameNexumVita/doom/`), **OpenTyrian** (freeware Tyrian 2.1 included), Snake, Pong against the Vita, FreeCell, Solitaire, Minesweeper, chess against the Vita and Sudoku
 - **Trophies:** all trophies stored on your Vita, with grades, icons, descriptions, **earned status and progress**, sortable by name or date
 - **Medals:** for Raptor Vita Port, C2-Vita and OpenRCT2Vita
-- **Social Hub (experimental):** activity feed, friends and messages read from the data stored on your Vita
+- **Social Hub (experimental):** friends list, activity feed and messages read from the data stored on your Vita (the app never signs in to PSN)
 - **Media:** photo gallery (albums, slideshow, zoom), music player (MP3, OGG, FLAC, WAV, MIDI), video player (MP4 H.264, up to 1920×1088)
 - **YouTube inside the app:** endless home feed, **Shorts** (portrait mode) and a **Live** section matched to your interests, search with channels, channel pages, subscriptions, history, **watch later** (synced with your account), Google login, 720p, **like & subscribe** in the player, **read and write comments**, read the live chat, no ads
+- **Browser:** reading view, bookmarks, find on page, forms and downloads (no JavaScript – a button opens the page in the Vita browser)
+- **Office:** **Writer** for Word files (.docx, .odt) and **Calc** for Excel files (.xlsx, .csv) with 45 functions – originals are never overwritten
+- **Backup:** saves of Vita games, PSP games and homebrew, plus one backup of the whole launcher
+- **Search** across games, settings, notes, events, media, trophies and files
 - **Notes**, **calendar** with public holidays for 10 countries, **weather** (Open-Meteo)
 - **Files:** all partitions, multi-select, copy / move / delete, VPK install, USB mode, FTP server
 - **GitHub:** download and install VPKs straight from **GitHub releases** (shows which version you have installed)
@@ -24,14 +42,29 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **Profile:** souls level from medals **and trophies**, games completed to 100%, statistics
 - **Info:** links with QR codes, full update history, list of all projects used
 - **Status bar:** battery with percent, Wi-Fi symbol with signal strength
-- **Settings:** dark / light theme, seasonal designs, sidebar or top bar, German / English, startup sound, app update
+- **Settings:** dark / light theme, seasonal designs, brightness, hide and reorder menu entries, analogue or digital clock, sidebar or top bar, German / English, startup sound, app update
 - **Optional LiveArea replacement (GNXV Helper plugin + kernel module):**
   - boots straight into GameNexumVita, without LiveArea sounds, with the app picture and a loading bar
   - returns to the app after a game
-  - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back
+  - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back (extra switch for ports that use all memory)
+  - always returns to the launcher, also after emulators and ports that close themselves
   - hold **L** while the Vita boots to skip the helper
 
-## What's new in v1.3.3
+## What's new in v1.4
+![Features](images/features.png)
+
+- **ROMs in the launcher:** choose your ROM folders and an installed emulator, then start games directly – with covers, play time and search. Single games or whole consoles can be hidden
+- **Game window** before the start: picture, play time, trophies or medals (can be switched off)
+- **Own game categories** with icons, optional genres, more built-in categories · pictures also show for Vita games you have never started
+- **Browser** with reading view · **Office** with Writer and Calc · **Backup** for saves and the launcher · **Search** across everything
+- **Always back to the launcher** after emulators and ports · **pause menu for ports** (own switch in the settings)
+- **Adjust the menu:** hide and move sections · **brightness** inside the app · analogue or digital clock on the start page
+- **Touch:** scroll every list, hold an entry for its menu, swipe sideways to change tabs
+- **Social Hub:** real friends list and detail windows · profile opens much faster · new calculator · faster autoboot
+- After updating: open the app once, then **restart the Vita** so the new helper is used
+
+<details><summary>v1.3.3</summary>
+
 - **Loading picture + pause menu** no longer use any video memory – Vita games that crashed at start with the setting on now start normally
 - **More stable:** the background kernel module now runs only once per Vita start (before, every return to the app loaded it again)
 - **Profile:** "100% completed" shows different games every time you open it
@@ -40,6 +73,8 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
 - **Fixed:** the letters L and R in names (e.g. YouTube channels) and on the keyboard showed up as button icons
 - **Fixed:** Freedoom and Tyrian no longer disappear after using USB mode · app updates now check every copied file
 - After updating: open the app once, then **restart the Vita** so the new module is used
+
+</details>
 
 <details><summary>v1.3.2</summary>
 
@@ -92,10 +127,11 @@ PS button controls window with power options · Pong and FreeCell · trophies so
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.3.3.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
+1. Copy `GameNexumVita_v1.4.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
 2. Optional LiveArea replacement: in the app go to **Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
 3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
+4. ROMs: **Settings → ROMs & emulators** → add a folder. Missing covers are downloaded from the libretro collection (can be switched off there).
 
 Media folders: photos `ux0:picture`, music `ux0:music`, videos `ux0:video` (or the `pictures`, `music`, `video` folders inside `ux0:data/GameNexumVita/`).
 
@@ -117,7 +153,11 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | OpenTyrian | GPL-2.0-or-later |
 | Tyrian 2.1 game data (freeware) | free to share, see `licenses/Tyrian-freeware-data.txt` |
 | Freedoom Phase 1 & 2 game data | BSD-3-Clause |
-| DejaVu Sans (chess pieces) | Bitstream Vera / DejaVu license |
+| litehtml (browser layout), with gumbo | BSD-3-Clause, Apache-2.0 |
+| libwebp, nanosvg, TLSF | BSD-3-Clause, zlib, BSD-3-Clause |
+| Knowledge about starting ROMs: Pocket Shelf by fthdgn | MIT |
+| Cover names and downloads: libretro-thumbnails | pictures belong to their owners, none are included |
+| DejaVu Sans (chess pieces, browser) | Bitstream Vera / DejaVu license |
 | Nuked OPL3 | LGPL-2.1+ |
 | Freedoom GENMIDI instrument bank | BSD-3-Clause |
 | SDL2 | zlib |
@@ -130,7 +170,7 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | stb_image (Sean Barrett) | public domain / MIT |
 | Weather data: Open-Meteo | CC BY 4.0 |
 
-No original id Software game data is included (Freedoom is a free replacement). GameNexumVita is a fan project and not affiliated with Sony Interactive Entertainment, Google/YouTube or id Software.
+No original id Software game data is included (Freedoom is a free replacement). GameNexumVita is a fan project and not affiliated with Sony Interactive Entertainment, Google/YouTube, id Software, Nintendo, Sega or Microsoft.
 
 If you want to track progress more closely, give feedback, or join the discussion: 🔗 Discord Community: https://discord.com/invite/xkSFYMCgHH
 
