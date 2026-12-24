@@ -1,4 +1,4 @@
-# GameNexumVita v1.4
+# GameNexumVita v1.4.1
 
 ![GameNexumVita](images/banner.png)
 
@@ -6,8 +6,8 @@ An all-in-one suite and optional LiveArea replacement for the PS Vita, in the de
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.4.vpk`
-The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install v1.4 once by hand – the updater of those versions could not download big releases.
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.4.1.vpk`
+The app updates itself: it checks this page at start-up (**Settings → App update**). Coming from v1.2 or v1.3: please install the latest version once by hand – the updater of those versions could not download big releases.
 
 ## Screenshots
 | Home | Game window | ROMs |
@@ -53,6 +53,11 @@ The app updates itself: it checks this page at start-up (**Settings → App upda
   - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back (extra switch for ports that use all memory)
   - always returns to the launcher, also after emulators and ports that close themselves
   - hold **L** while the Vita boots to skip the helper
+
+## What's new in v1.4.1
+- **Delete games in the launcher:** normally (game data stays, a Vita save is backed up first) or completely with saves, updates, DLC and the data folders you choose
+- **Start sound and quiet background music**, both can be switched off in the settings
+- Arrows show when the list of categories or genres goes on
 
 ## What's new in v1.4
 ![Features](images/features.png)
@@ -132,7 +137,7 @@ PS button controls window with power options · Pong and FreeCell · trophies so
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.4.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
+1. Copy `GameNexumVita_v1.4.1.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → App update**).
 2. Optional LiveArea replacement: in the app go to **Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
 3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
