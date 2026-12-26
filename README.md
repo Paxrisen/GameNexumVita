@@ -1,4 +1,4 @@
-# GameNexumVita v1.4.2
+# GameNexumVita v1.4.3
 
 ![GameNexumVita](images/banner.png)
 
@@ -6,7 +6,7 @@ An all-in-one suite and optional LiveArea replacement for the PS Vita, in the de
 
 > **Made with AI:** GameNexumVita was created entirely with AI (Claude by Anthropic). I (Paxrisen) only contributed the ideas and tested every build on a real PS Vita.
 
-**Download:** see [Releases](../../releases) → `GameNexumVita_v1.4.2.vpk`
+**Download:** see [Releases](../../releases) → `GameNexumVita_v1.4.3.vpk`
 The app updates itself: it checks this page at start-up (**Settings → About & update**). Coming from v1.2 or v1.3: please install the latest version once by hand – the updater of those versions could not download big releases.
 
 ## Screenshots
@@ -14,54 +14,72 @@ The app updates itself: it checks this page at start-up (**Settings → About & 
 |---|---|---|
 | ![Home](images/home.png) | ![Profile](images/profile.png) | ![Game window](images/window.png) |
 
-| ROMs | Settings | Backgrounds |
+| News | Side menu | ROMs |
 |---|---|---|
-| ![ROMs](images/romlist.png) | ![Settings](images/settings.png) | ![Backgrounds](images/backgrounds.png) |
+| ![News about my ports](images/news.png) | ![Side menu](images/games.png) | ![ROMs](images/romlist.png) |
+
+| Settings | Backgrounds | Chess |
+|---|---|---|
+| ![Settings](images/settings.png) | ![Backgrounds](images/backgrounds.png) | ![Chess](images/chess.png) |
 
 | Web radio | Music in full screen | Storage |
 |---|---|---|
 | ![Web radio](images/radio.png) | ![Music in full screen](images/visual.png) | ![Storage](images/storage.png) |
 
-| Browser | Calc | Chess | FreeCell |
-|---|---|---|---|
-| ![Browser](images/browser.png) | ![Calc](images/calc.png) | ![Chess](images/chess.png) | ![FreeCell](images/freecell.png) |
+| Browser | Calc | FreeCell |
+|---|---|---|
+| ![Browser](images/browser.png) | ![Calc](images/calc.png) | ![FreeCell](images/freecell.png) |
 
 ![Dark, light or your colour](images/look.png)
 
 *Rendered from the app itself with invented demo games.*
 
 ## Features
-- **Start page:** chosen game with picture and play time, recently played games and tiles for weather, events, play time, level, trophies, medals, music, YouTube, storage, notes and alarm – hide and move them as you like
+- **Start page:** chosen game with picture and play time, recently played games and tiles for **news about my ports**, weather, events, play time, level, trophies, medals, music, YouTube, storage, notes and alarm – hide and move them as you like
 - **Your own look:** dark or light with any accent colour, eight backgrounds or your own photo, seasonal designs for Halloween, Christmas, New Year and Easter
 - **Games:** all installed games and apps in categories (your own order, **own categories** with an icon, optional genres), launched directly (grid or list), **play time** for every game started from the app, a **game window** with picture, play time and trophies before the start
 - **ROMs:** pick the folders with your ROMs, choose an installed emulator per console and start them right from the launcher – with covers. Works with RetroArch, Emu4Vita++, Azahar, DSVita, NooDS, DaedalusX64, Flycast, PCSX AwO and FAKE-08 (no ROMs or emulators are included)
+- **PSP and PSone (experimental):** games in Adrenaline's folders (ISO, CSO, PBP) appear under PSP and PSOne and start without a bubble – see step 5 below
+- **Assistant:** answers small questions about your games, play time, weather and settings, without internet
 - **Arcade:** Doom running inside the app (**Freedoom 1 & 2 included**, or your own doom.wad / doom2.wad / plutonia.wad / tnt.wad in `ux0:data/GameNexumVita/doom/`), **OpenTyrian** (freeware Tyrian 2.1 included), Snake, Pong against the Vita, FreeCell, Solitaire, Minesweeper, chess against the Vita and Sudoku
 - **Trophies:** all trophies stored on your Vita, with grades, icons, descriptions, **earned status and progress**, sortable by name or date
 - **Medals:** for Raptor Vita Port, C2-Vita, OpenRCT2Vita and Z-Vita
 - **Social Hub (experimental):** friends list, activity feed and messages read from the data stored on your Vita (the app never signs in to PSN)
 - **Media:** photo gallery (albums, slideshow, zoom), music player (MP3, OGG, FLAC, WAV, MIDI), **web radio** (stations by country and genre, search, favourites, song titles), music and radio in **full screen** with 24 moving pictures, video player (MP4 H.264, up to 1920×1088)
 - **YouTube inside the app:** endless home feed, **Shorts** (portrait mode) and a **Live** section matched to your interests, search with channels, channel pages, subscriptions, history, **watch later** (synced with your account), Google login, 720p, **like & subscribe** in the player, **read and write comments**, read the live chat, no ads
-- **Browser:** reading view, bookmarks, find on page, forms and downloads (no JavaScript – a button opens the page in the Vita browser)
+- **Browser:** reading view, news feeds, bookmarks, find on page, forms and downloads (no JavaScript – a button opens the page in the Vita browser)
 - **Office:** **Writer** for Word files (.docx, .odt) and **Calc** for Excel files (.xlsx, .csv) with 45 functions – originals are never overwritten
 - **Backup:** saves of Vita games, PSP games and homebrew, plus one backup of the whole launcher
 - **Search** across games, settings, notes, events, media, trophies and files
 - **Storage:** which games and folders take up the most space
 - **Alarm clock, timer and stopwatch** (they ring while the app is open)
-- **Notes**, **calendar** with public holidays for 10 countries, **weather** (Open-Meteo)
-- **Files:** all partitions, multi-select, copy / move / delete, VPK install, USB mode, FTP server
+- **Notes**, **calendar** with public holidays for 10 countries, **weather** (Open-Meteo, °C or °F)
+- **Files:** all partitions, multi-select, copy / move / delete, text editor, hex view, unpack ZIP, VPK install, USB mode, FTP server
 - **GitHub:** download and install VPKs straight from **GitHub releases** (shows which version you have installed)
 - **Calculator**
 - **PS button:** opens a controls window with LiveArea / Sleep / Restart / Power off (replaces the quick menu while the app runs)
 - **Profile:** own name and avatar or your PSN profile, souls level from medals **and trophies**, games completed to 100%, statistics, **look back at your play time** by week and year
 - **Info:** links with QR codes, full update history, list of all projects used
 - **Status bar:** battery with percent, Wi-Fi symbol with signal strength
-- **Settings** sorted into categories: personalization, brightness, hide and reorder menu entries, analogue or digital clock, sidebar or top bar, German / English, start sound and background music, app update
+- **Settings** sorted into categories: personalization, brightness, hide and reorder menu entries, analogue or digital clock, sidebar or top bar, new or classic side menu, **English / German / Spanish / French / Portuguese (Brazil)**, start sound and background music, app update
 - **Optional LiveArea replacement (GNXV Helper plugin + kernel module):**
   - boots straight into GameNexumVita, without LiveArea sounds, with the app picture and a loading bar
   - returns to the app after a game
   - **pause menu:** press PS in a game started from the app, hold △ to close the game and go straight back (extra switch for ports that use all memory)
   - always returns to the launcher, also after emulators and ports that close themselves
   - hold **L** while the Vita boots to skip the helper
+
+## What's new in v1.4.3
+- **News on the start page:** see what is new in all of my Vita ports, with the release notes from GitHub. One button takes you to the download
+- **New languages:** Spanish, French and Brazilian Portuguese, next to English and German
+- **New side menu:** categories, tabs and drives now stand on the left. If you prefer the old menu, switch to **Classic** in the settings
+- **PSP and PSone games without a bubble (experimental):** games from Adrenaline's folders appear in their categories and start directly
+- **Assistant:** answers small questions like "What should I play?" or "How much did I play this week?" – works offline
+- **Files:** open, edit and save text files, hex view, unpack ZIP files, play music and videos
+- **Weather:** °F, mph and inches for the USA, or whichever units you choose
+- **Browser:** reads news feeds and finds the text of more JavaScript pages
+- **Radio** shows station pictures · **updates** show a progress bar · help for ROM file types and a short setup at the first start
+- Clearer explanation when YouTube blocks your connection
 
 ## What's new in v1.4.2
 - **ROMs:** compressed 3DS games made by Azahar are found now (`.zcci`, `.zcxi`, `.z3dsx`). Your ROM folders are searched once more after the update
@@ -161,11 +179,12 @@ PS button controls window with power options · Pong and FreeCell · trophies so
 PS Vita or PS TV with HENkaku / Ensō (taiHEN). Enable *unsafe homebrew* in the HENkaku settings.
 
 ## Install
-1. Copy `GameNexumVita_v1.4.2.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → About & update**).
+1. Copy `GameNexumVita_v1.4.3.vpk` to your Vita and install it with VitaShell. From v1.3.1 on the app offers updates itself (**Settings → About & update**).
 2. Optional LiveArea replacement: in the app go to **Settings** → enable **Autoboot**, then reboot.
    Coming from v1.0: switch Autoboot **off and on again** once (this adds the new kernel module), then reboot.
 3. Optional: enable **Loading picture + pause menu** in the settings for the boot picture and the pause menu.
 4. ROMs: **Settings → ROMs & emulators** → add a folder. Missing covers are downloaded from the libretro collection (can be switched off there).
+5. PSP and PSone games (experimental): in Adrenaline open the recovery menu and switch on **Autorun /PSP/GAME/BOOT/EBOOT.PBP** once. The app shows this hint too.
 
 Media folders: photos `ux0:picture`, music `ux0:music`, videos `ux0:video` (or the `pictures`, `music`, `video` folders inside `ux0:data/GameNexumVita/`).
 
@@ -195,6 +214,7 @@ GameNexumVita as a whole is distributed under the **GNU GPL v3.0** (see `LICENSE
 | Nuked OPL3 | LGPL-2.1+ |
 | Freedoom GENMIDI instrument bank | BSD-3-Clause |
 | SDL2 | zlib |
+| PSPSDK (start program for Adrenaline) | BSD-3-Clause |
 | dr_mp3 / dr_flac / dr_wav, stb_vorbis | public domain / MIT |
 | Selawik font (Microsoft) | SIL OFL 1.1 |
 | Work Sans font (browser) | SIL OFL 1.1 |
