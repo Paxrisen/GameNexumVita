@@ -57,7 +57,7 @@ The app updates itself: it checks this page at start-up (**Settings → About & 
 - **Trophies:** all trophies stored on your Vita, with grades, icons, descriptions, **earned status and progress**, sortable by name or date
 - **Medals:** for Raptor Vita Port, C2-Vita, OpenRCT2Vita and Z-Vita
 - **Social Hub (experimental):** friends list, activity feed and messages read from the data stored on your Vita (the app never signs in to PSN), plus **rooms** for text and voice chat with up to ten people
-- **Lock screen** with three clocks and widgets for weather, alarm and music
+- **Lock screen** with five clocks and widgets for weather, alarm and music
 - **Vita settings:** screen, sound, power, language, notifications, network and more, changed right in the launcher
 - **News** from my ports and your own sources (RSS, GitHub, YouTube channels, Lemmy, Mastodon)
 - **Camera:** take photos and videos with both cameras of the Vita, with self-timer, zoom and effects; the shutter sound can be made quieter or switched off
@@ -90,12 +90,12 @@ The app updates itself: it checks this page at start-up (**Settings → About & 
 ![New in 1.5](images/features15.png)
 
 - **Rooms** in the Social Hub: write and talk with up to ten people, with emoji. One person opens a room, the others enter its 11-letter code. No account needed
-- **Own lock screen** with three clocks and widgets for weather, alarm and music or radio. △ on the lock screen moves the widgets or switches them off. Choose **Lock** in the PS button window to keep it on. Sony's lock screen can be switched off
+- **Own lock screen** with five clocks, three of them with hands, and widgets for weather, alarm and music or radio. △ on the lock screen changes the clock, moves it left, middle or right, and arranges the widgets. Choose **Lock** in the PS button window to keep it on. Sony's lock screen can be switched off
 - **Six game views:** stage, large cards, grid, two lists and icons only (△ in the Games section)
-- **Favourites** on the start page, foldable with L/R · **random game** from the categories you choose
-- **Browser:** news sites appear as a list with pictures, and the article opens next to it. JavaScript, a clearer reading view, logins stay saved, and YouTube links and music files play in the app
+- **Favourites** on the start page, foldable with L/R, and they fold up again by themselves when you leave the page · **random game** from the categories you choose
+- **Browser:** news sites and other overview pages appear as a list with pictures, even without RSS, and the article opens next to it. JavaScript, a clearer reading view, logins stay saved, and YouTube links and music files play in the app
 - **News from your own sources:** sites with RSS, GitHub projects, YouTube channels, Lemmy and Mastodon
-- **Equalizer** for music and radio with ten bands and nine presets. The **lights of the Vita** can follow the beat
+- **Equalizer** for music and radio with ten bands and nine presets. The **lights of the Vita** can follow the beat, with a separate switch for the lock screen
 - **Vita settings** in the launcher: screen, sound, power, language, notifications, network and more. △ brings the old value back
 - **Five background songs and start sounds.** Pictures and music of your LiveArea themes can be used, too
 - **Eleven keyboard layouts,** including Japanese and Chinese. Asian and Cyrillic letters are shown in the whole app
